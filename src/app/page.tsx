@@ -1,18 +1,22 @@
+import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import VideoIntro from "@/components/VideoIntro";
-import Mission from "@/components/Mission";
+import Prayer from "@/components/Prayer";
 import ElderGrid from "@/components/ElderGrid";
-import Blessing from "@/components/Blessing";
+import Vision from "@/components/Vision";
+import Nominate from "@/components/Nominate";
+import Support from "@/components/Support";
 import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
     <>
+      <Navbar />
       <Hero />
-      <VideoIntro />
-      <Mission />
+      <Prayer />
       <ElderGrid />
-      <Blessing />
+      <Vision />
+      <Nominate />
+      <Support />
       <Footer />
     </>
   );

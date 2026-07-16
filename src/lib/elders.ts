@@ -1,57 +1,90 @@
 export interface Elder {
   id: string;
   name: string;
-  title: string;
-  location: string;
+  descriptor: string;
+  oneLine: string;
+  tags: string[];
+  quote: string;
   photo: string;
-  videoUrl: string;
-  bio: string;
-  links: { label: string; url: string }[];
+  buttonHref: string;
+  external: boolean;
 }
 
 export const ELDERS: Elder[] = [
   {
+    id: "gail-lacroix",
+    name: "Gail LaCroix",
+    descriptor: "Durango, Colorado",
+    oneLine:
+      "A maverick who carved her own path — creative, Reiki Master, and fierce champion of authentic expression.",
+    tags: [
+      "Creativity",
+      "Healing",
+      "Authentic Expression",
+      "Feminine Wisdom",
+      "Spirit",
+      "Maverick",
+    ],
+    quote: "Quote from conversation coming soon.",
+    photo: "/elders/gail-lacroix.jpg",
+    buttonHref: "#gail-lacroix",
+    external: false,
+  },
+  {
     id: "eduardo-wayo-longoria",
     name: 'Eduardo "Wayo" Longoria',
-    title: "Elder & Traditional Wisdom Keeper",
-    location: "Mexico",
-    photo: "/elders/eduardo.jpg",
-    videoUrl: "https://www.youtube.com/embed/8FXBrcMNfbU",
-    bio: "A conversation from the edge of the inner wilderness — stories, tradition, and the wisdom of a life lived in devotion to craft and community.",
-    links: [
-      { label: "Watch on YouTube", url: "https://www.youtube.com/watch?v=8FXBrcMNfbU" },
+    descriptor: "Austin, Texas · Age 82",
+    oneLine:
+      "Keeper of the community table — co-founder of Casa de Luz, feeding Austin's soul through plant-based community since 1991.",
+    tags: [
+      "Community",
+      "Food as Medicine",
+      "Sustainability",
+      "Elder Wisdom",
+      "Activism",
     ],
+    quote:
+      "When individuals enter such a space and embrace its purpose, they are met with an atmosphere of care and intentionality that makes transformation inevitable.",
+    photo: "/elders/eduardo.jpg",
+    buttonHref: "https://casadeluz.org",
+    external: true,
   },
   {
     id: "dr-richard-massey",
-    name: "Dr. Richard Massey",
-    title: "Elder",
-    location: "",
-    photo: "/elders/richard-massey.jpg",
-    videoUrl: "",
-    bio: "Add Dr. Richard Massey's story here.",
-    links: [],
-  },
-  {
-    id: "gail-lacroix",
-    name: "Gail LaCroix",
-    title: "Elder & Reiki Master",
-    location: "Durango, Colorado",
-    photo: "/elders/gail-lacroix.jpg",
-    videoUrl: "https://www.youtube.com/embed/AOvoDY5RE24",
-    bio: "A chance meeting on the Animas River Trail led to a conversation with a woman who has spent her life carving her own path. Raised Catholic, Gail knew early on that the roles society expected of her didn't fit — so she became a maverick instead: a creative, a reiki master, and a lover of life's mysteries, devoted to helping others find their authentic expression.",
-    links: [
-      { label: "Watch on YouTube", url: "https://www.youtube.com/watch?v=AOvoDY5RE24" },
+    name: "Dr. Richard Massey, MD",
+    descriptor: "Austin, Texas · 51 Years of Healing",
+    oneLine:
+      "From battlefield medicine to soul-level healing — bridging conventional medicine with the profound intelligence of the heart for over five decades.",
+    tags: [
+      "Heart Intelligence",
+      "Healing",
+      "Ancestral Patterns",
+      "Integrative Medicine",
+      "Soul Work",
     ],
+    quote:
+      "The heart is not merely a pump — it is our most powerful center of intelligence.",
+    photo: "/elders/richard-massey.jpg",
+    buttonHref: "https://richardmasseymd.com",
+    external: true,
   },
   {
     id: "mark",
     name: "Mark",
-    title: "Elder",
-    location: "",
+    descriptor: "Austin, Texas · An Original",
+    oneLine:
+      "An Austin original — quietly tending the land nobody asked him to tend, planting blue oaks in the Greenbelt, living exactly as he pleases.",
+    tags: [
+      "Stewardship",
+      "Nature",
+      "Authenticity",
+      "Urban Ecology",
+      "Presence",
+      "Austin",
+    ],
+    quote: "Quote from conversation coming soon.",
     photo: "/elders/mark.jpg",
-    videoUrl: "",
-    bio: "Add Mark's story here.",
-    links: [],
+    buttonHref: "#mark",
+    external: false,
   },
 ];
