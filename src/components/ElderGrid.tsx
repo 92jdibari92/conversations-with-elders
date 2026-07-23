@@ -56,6 +56,18 @@ function ElderCard({
           &ldquo;{elder.quote}&rdquo;
         </blockquote>
 
+        {elder.videoUrl && (
+          <div className="relative w-full aspect-video rounded-md overflow-hidden border border-moss/40 mb-8">
+            <iframe
+              src={elder.videoUrl}
+              title={`${elder.name} video snippet`}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+              className="absolute inset-0 w-full h-full border-0"
+            />
+          </div>
+        )}
+
         <button
           type="button"
           onClick={(e) => {

@@ -11,6 +11,7 @@ export interface Elder {
   tags: string[];
   quote: string;
   photo: string;
+  videoUrl?: string;
   bio: string;
   careAbout: string[];
   connect: ConnectLink[];
@@ -33,6 +34,7 @@ export const ELDERS: Elder[] = [
     ],
     quote: "Quote coming soon.",
     photo: "/elders/gail-lacroix.jpg",
+    videoUrl: "https://www.youtube.com/embed/AOvoDY5RE24",
     bio: "I first met Gail on the Animas River Trail in downtown Durango — her smile, playful nature, and curiosity stopped me in my tracks. After running into her a few more times on the trail, I asked her to sit with me so we could channel some of her energy and wisdom together. Gail grew up Catholic and knew early on that society's prescribed roles for women were not for her. She carved her own way — and still does. She is a creative, a Reiki Master, a lover of life, open-minded to mystery, and deeply committed to helping people find their authentic expression.",
     careAbout: [
       "Helping people find and live their authentic expression.",
@@ -92,6 +94,7 @@ export const ELDERS: Elder[] = [
     quote:
       "The heart is not merely a pump — it is our most powerful center of intelligence.",
     photo: "/elders/DrMasseyPhoto.jpg",
+    videoUrl: "https://www.youtube.com/embed/JYkvZhCyN8c",
     bio: "Dr. Richard Massey has spent 51 years walking the path of healing — from U.S. Air Force medic to board-certified anesthesiologist to integrative healer whose work now bridges conventional medicine with the profound intelligence of the heart. Based in Austin, he guides individuals through Heart Coherence, Family Constellations, and Recall Healing — modalities that reach the ancestral and emotional roots of illness rather than just the symptoms. He runs a free weekly Family Constellation Circle every Monday at Casa de Luz, open to all.",
     careAbout: [
       "Heart-brain coherence and the intelligence of the heart.",

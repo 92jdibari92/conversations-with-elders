@@ -114,14 +114,26 @@ export default function ElderModal({
             {elder.bio}
           </p>
 
-          <div className="relative w-full aspect-video rounded-md overflow-hidden bg-black/60 border border-moss/40 flex flex-col items-center justify-center gap-2 mb-10">
-            <div className="w-14 h-14 rounded-full bg-cream/10 flex items-center justify-center">
-              <PlayIcon />
+          {elder.videoUrl ? (
+            <div className="relative w-full aspect-video rounded-md overflow-hidden border border-moss/40 mb-10">
+              <iframe
+                src={elder.videoUrl}
+                title={`${elder.name} video`}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+                className="absolute inset-0 w-full h-full border-0"
+              />
             </div>
-            <p className="text-cream/50 font-body text-xs tracking-wide uppercase">
-              Video coming soon
-            </p>
-          </div>
+          ) : (
+            <div className="relative w-full aspect-video rounded-md overflow-hidden bg-black/60 border border-moss/40 flex flex-col items-center justify-center gap-2 mb-10">
+              <div className="w-14 h-14 rounded-full bg-cream/10 flex items-center justify-center">
+                <PlayIcon />
+              </div>
+              <p className="text-cream/50 font-body text-xs tracking-wide uppercase">
+                Video coming soon
+              </p>
+            </div>
+          )}
 
           <div className="w-full max-w-2xl text-left mb-10">
             <h4 className="font-heading text-xl text-cream mb-4">
